@@ -1,0 +1,10 @@
+robot
+koala
+o2-ball
+block-man
+glass-paper-weight
+baby
+dinosaur
+rabbit
+unknown
+dog

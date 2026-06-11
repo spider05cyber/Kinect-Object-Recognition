@@ -1,0 +1,351 @@
+RF
+=== Results using SHAPE + DEPTH + COLOUR features (no HOG) ===
+Confusion matrix:
+[[3 0 0 0 0 0 0 0 0 0]
+ [0 2 0 0 0 0 0 0 0 1]
+ [0 0 3 0 0 0 0 0 0 0]
+ [1 0 0 1 0 1 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 1 0 1 0 0 1]
+ [0 0 0 0 0 0 0 3 0 0]
+ [0 0 0 0 0 0 0 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.75      1.00      0.86         3
+         block-man       0.40      0.67      0.50         3
+          dinosaur       1.00      1.00      1.00         3
+               dog       1.00      0.33      0.50         3
+glass-paper-weight       0.00      0.00      0.00         3
+             koala       0.75      1.00      0.86         3
+           o2-ball       1.00      0.33      0.50         3
+            rabbit       1.00      1.00      1.00         3
+             robot       1.00      1.00      1.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.70        27
+         macro avg       0.69      0.63      0.62        27
+      weighted avg       0.77      0.70      0.69        27
+
+
+============================================================
+
+=== Results using SHAPE + DEPTH + COLOUR + HOG features ===
+Confusion matrix:
+[[2 0 0 1 0 0 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [1 1 0 0 0 0 1 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 1 0 1 0 0 1]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.67      0.67      0.67         3
+         block-man       0.30      1.00      0.46         3
+          dinosaur       1.00      1.00      1.00         3
+               dog       0.00      0.00      0.00         3
+glass-paper-weight       0.00      0.00      0.00         3
+             koala       1.00      1.00      1.00         3
+           o2-ball       0.50      0.33      0.40         3
+            rabbit       0.00      0.00      0.00         3
+             robot       1.00      1.00      1.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.56        27
+         macro avg       0.45      0.50      0.45        27
+      weighted avg       0.50      0.56      0.50        27
+
+
+============================================================
+
+=== Results using REDUCED features (area, aspect_ratio, mean_depth, std_depth, colour_histogram) ===
+Confusion matrix:
+[[2 0 0 1 0 0 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [0 0 0 3 0 0 0 0 0 0]
+ [0 0 0 0 0 0 3 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 0 0 1 0 0 2]
+ [0 0 0 3 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       1.00      0.67      0.80         3
+         block-man       1.00      1.00      1.00         3
+          dinosaur       1.00      1.00      1.00         3
+               dog       0.43      1.00      0.60         3
+glass-paper-weight       0.00      0.00      0.00         3
+             koala       1.00      1.00      1.00         3
+           o2-ball       0.25      0.33      0.29         3
+            rabbit       0.00      0.00      0.00         3
+             robot       1.00      1.00      1.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.67        27
+         macro avg       0.57      0.60      0.57        27
+      weighted avg       0.63      0.67      0.63        27
+
+
+============================================================
+
+=== Results using SHAPE + DEPTH + COLOUR features (no HOG) with EXTENDED 5 PICS PER CLASS ===
+Confusion matrix:
+[[4 0 0 0 0 1 0 0 0 0]
+ [0 4 0 0 1 0 0 0 0 0]
+ [0 0 5 0 0 0 0 0 0 0]
+ [0 0 0 4 0 0 0 1 0 0]
+ [0 3 0 0 2 0 0 0 0 0]
+ [0 0 0 0 0 4 0 0 1 0]
+ [0 0 0 0 0 0 4 0 0 1]
+ [0 0 0 0 0 0 0 5 0 0]
+ [0 0 0 0 0 0 0 0 5 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       1.00      0.80      0.89         5
+         block-man       0.57      0.80      0.67         5
+          dinosaur       1.00      1.00      1.00         5
+               dog       1.00      0.80      0.89         5
+glass-paper-weight       0.67      0.40      0.50         5
+             koala       0.80      0.80      0.80         5
+           o2-ball       1.00      0.80      0.89         5
+            rabbit       0.83      1.00      0.91         5
+             robot       0.83      1.00      0.91         5
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.82        45
+         macro avg       0.77      0.74      0.75        45
+      weighted avg       0.86      0.82      0.83        45
+
+
+============================================================
+
+=== Results using SPATIAL + DEPTH features ONLY (no colour) ===
+Confusion matrix:
+[[2 0 0 2 0 0 0 1 0 0]
+ [0 1 0 0 0 0 4 0 0 0]
+ [0 0 3 1 0 0 0 0 1 0]
+ [0 0 0 3 0 2 0 0 0 0]
+ [0 0 0 0 0 0 5 0 0 0]
+ [0 0 0 0 0 2 0 3 0 0]
+ [0 0 0 0 3 0 0 0 0 2]
+ [0 1 0 0 0 4 0 0 0 0]
+ [0 0 0 0 0 2 0 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       1.00      0.40      0.57         5
+         block-man       0.50      0.20      0.29         5
+          dinosaur       1.00      0.60      0.75         5
+               dog       0.50      0.60      0.55         5
+glass-paper-weight       0.00      0.00      0.00         5
+             koala       0.20      0.40      0.27         5
+           o2-ball       0.00      0.00      0.00         5
+            rabbit       0.00      0.00      0.00         5
+             robot       0.75      0.60      0.67         5
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.31        45
+         macro avg       0.40      0.28      0.31        45
+      weighted avg       0.44      0.31      0.34        45
+
+
+============================================================
+
+=== Results using SHAPE + DEPTH + COLOUR + HOG features with EXTENDED DATASET ===
+Confusion matrix:
+[[5 0 0 0 0 0 0 0 0 0]
+ [0 4 0 0 0 0 1 0 0 0]
+ [0 0 5 0 0 0 0 0 0 0]
+ [0 0 0 3 0 0 2 0 0 0]
+ [0 4 0 0 0 0 1 0 0 0]
+ [0 0 0 0 0 5 0 0 0 0]
+ [0 0 0 0 1 0 2 0 0 2]
+ [0 0 0 0 0 0 1 4 0 0]
+ [0 0 0 0 0 0 0 0 5 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       1.00      1.00      1.00         5
+         block-man       0.50      0.80      0.62         5
+          dinosaur       1.00      1.00      1.00         5
+               dog       1.00      0.60      0.75         5
+glass-paper-weight       0.00      0.00      0.00         5
+             koala       1.00      1.00      1.00         5
+           o2-ball       0.29      0.40      0.33         5
+            rabbit       1.00      0.80      0.89         5
+             robot       1.00      1.00      1.00         5
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.73        45
+         macro avg       0.68      0.66      0.66        45
+      weighted avg       0.75      0.73      0.73        45
+
+
+=== SVM Results: SHAPE + DEPTH + COLOUR (no HOG) ===
+Confusion matrix:
+[[3 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 2 0 0 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [3 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 2 0 0 0 0 0]
+ [0 0 0 0 3 0 0 0 0 0]
+ [0 0 0 0 2 0 1 0 0 0]
+ [2 0 0 0 0 0 0 1 0 0]
+ [0 0 0 0 0 0 0 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.38      1.00      0.55         3
+         block-man       0.50      0.33      0.40         3
+          dinosaur       1.00      1.00      1.00         3
+               dog       0.00      0.00      0.00         3
+glass-paper-weight       0.22      0.67      0.33         3
+             koala       0.00      0.00      0.00         3
+           o2-ball       1.00      0.33      0.50         3
+            rabbit       1.00      0.33      0.50         3
+             robot       1.00      1.00      1.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.52        27
+         macro avg       0.51      0.47      0.43        27
+      weighted avg       0.57      0.52      0.48        27
+
+
+=== SVM Results: SHAPE + DEPTH + COLOUR + HOG ===
+Confusion matrix:
+[[2 0 0 1 0 0 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [3 0 0 0 0 0 0 0 0 0]
+ [0 1 0 0 0 0 2 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 2 0 1 0 0 0]
+ [1 0 0 0 0 0 2 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.33      0.67      0.44         3
+         block-man       0.75      1.00      0.86         3
+          dinosaur       0.50      1.00      0.67         3
+               dog       0.00      0.00      0.00         3
+glass-paper-weight       0.00      0.00      0.00         3
+             koala       1.00      1.00      1.00         3
+           o2-ball       0.20      0.33      0.25         3
+            rabbit       0.00      0.00      0.00         3
+             robot       0.00      0.00      0.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.44        27
+         macro avg       0.28      0.40      0.32        27
+      weighted avg       0.31      0.44      0.36        27
+
+
+=== SVM Results: REDUCED (area, aspect_ratio, mean_depth, std_depth, colour_histogram) ===
+Confusion matrix:
+[[3 0 0 0 0 0 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0]
+ [0 0 3 0 0 0 0 0 0 0]
+ [3 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 3 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 2 0 1 0 0 0]
+ [3 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 3 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.33      1.00      0.50         3
+         block-man       1.00      1.00      1.00         3
+          dinosaur       1.00      1.00      1.00         3
+               dog       0.00      0.00      0.00         3
+glass-paper-weight       0.00      0.00      0.00         3
+             koala       1.00      1.00      1.00         3
+           o2-ball       0.14      0.33      0.20         3
+            rabbit       0.00      0.00      0.00         3
+             robot       0.00      0.00      0.00         3
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.48        27
+         macro avg       0.35      0.43      0.37        27
+      weighted avg       0.39      0.48      0.41        27
+
+
+=== SVM Results: SHAPE + DEPTH + COLOUR (no HOG) with EXTENDED DATASET ===
+Confusion matrix:
+[[4 0 0 0 0 0 0 1 0 0]
+ [0 5 0 0 0 0 0 0 0 0]
+ [0 0 5 0 0 0 0 0 0 0]
+ [0 0 0 3 0 2 0 0 0 0]
+ [0 5 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 2 0 0 3 0]
+ [0 0 0 0 0 0 4 0 0 1]
+ [0 0 0 0 0 0 0 5 0 0]
+ [0 0 0 0 0 0 0 0 5 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       1.00      0.80      0.89         5
+         block-man       0.50      1.00      0.67         5
+          dinosaur       1.00      1.00      1.00         5
+               dog       1.00      0.60      0.75         5
+glass-paper-weight       0.00      0.00      0.00         5
+             koala       0.50      0.40      0.44         5
+           o2-ball       1.00      0.80      0.89         5
+            rabbit       0.83      1.00      0.91         5
+             robot       0.62      1.00      0.77         5
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.73        45
+         macro avg       0.65      0.66      0.63        45
+      weighted avg       0.72      0.73      0.70        45
+
+
+=== SVM Results: SHAPE + DEPTH + COLOUR + HOG with EXTENDED DATASET ===
+Confusion matrix:
+[[4 0 0 1 0 0 0 0 0 0]
+ [0 5 0 0 0 0 0 0 0 0]
+ [0 0 5 0 0 0 0 0 0 0]
+ [3 0 0 0 0 0 2 0 0 0]
+ [0 3 0 0 0 0 2 0 0 0]
+ [0 0 0 0 0 5 0 0 0 0]
+ [0 0 0 0 3 0 2 0 0 0]
+ [0 0 0 0 0 0 5 0 0 0]
+ [0 0 0 0 0 0 2 0 3 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Classification report:
+                    precision    recall  f1-score   support
+
+              baby       0.57      0.80      0.67         5
+         block-man       0.62      1.00      0.77         5
+          dinosaur       1.00      1.00      1.00         5
+               dog       0.00      0.00      0.00         5
+glass-paper-weight       0.00      0.00      0.00         5
+             koala       1.00      1.00      1.00         5
+           o2-ball       0.15      0.40      0.22         5
+            rabbit       0.00      0.00      0.00         5
+             robot       1.00      0.60      0.75         5
+       tennis-ball       0.00      0.00      0.00         0
+
+          accuracy                           0.53        45
+         macro avg       0.44      0.48      0.44        45
+      weighted avg       0.48      0.53      0.49        45
+
